@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(python:*)",
+      "Bash(source:*)",
+      "Bash(npx create-react-app:*)",
+      "Bash(winget:*)",
+      "Bash(ffmpeg:*)",
+      "Bash(\"/c/Users/joseu/AppData/Local/Microsoft/WinGet/Links/ffmpeg.exe\":*)",
+      "Bash(unzip:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
